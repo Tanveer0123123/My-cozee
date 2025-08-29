@@ -1,0 +1,297 @@
+
+*{
+  font-weight: 100;
+}
+.home-container {
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  text-align: center;
+  position: relative;
+  overflow-x: hidden;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo img {
+  width: 150px;
+  height: 45px;
+  margin-left: 70px; 
+}
+
+.logo span {
+  font-size: 30px;
+  font-weight: 600;
+  color: #111;
+}
+
+.logo span b {
+  color: #BC2C3D;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #BC2C3D;
+  font-size: 20px;
+  font-family: "Poppins";
+}
+
+.login-btn,
+.signup-btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: #BC2C3D;
+  color: white;
+  width: 118px;
+  height: 38px;
+}
+
+.signup-btn {
+  border: 2px solid #BC2C3D;
+  background: transparent;
+  color: #BC2C3D;
+  width: 118px;
+  height: 38px;
+}
+
+.hero {
+  width: 969px;
+  height: 162px;
+  margin: 80px auto 40px auto;
+  padding: 0 20px; 
+}
+
+.hero h1 {
+  font-size: 32px; 
+  margin-bottom: 15px;
+  gap: 8px;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero .highlight {
+  color: #e23744;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-bottom: 40px;
+  line-height: 25px;
+}
+
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  width: 626px;
+  height: 65px;
+  padding: 8px 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;        
+  overflow: visible;
+}
+
+.search-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  padding: 6px 14px;
+  position: relative; 
+  z-index: 1;
+}
+
+.search-field:not(:last-of-type)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 20%;           
+  height: 60%;        
+  width: 2px;
+  background: #ddd;   
+  pointer-events: none; 
+}
+
+.search-field label {
+  font-size: 11px;
+  font-weight: 500;
+  margin-bottom: 2px;
+  text-align: left;
+  color: #666;
+}
+
+.search-field select {
+  border: none;
+  outline: none;
+  font-size: 19px;
+  font-weight: 500;
+  color: #BC2C3D;
+  background: transparent;
+  cursor: pointer;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+  appearance: auto;   
+}
+
+.search-btn {
+  padding: 12px 36px;   
+  border: none;
+  background: #BC2C3D;
+  color: #fff;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-left: 10px;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.search-btn:hover {
+  background: #a52331;
+}
+
+.city-bg {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  z-index: 0;
+  margin-top: -190px; 
+}
+
+.city-bg img {
+  width: 1350px;
+  height: 518px;
+  object-fit: cover;
+  z-index: -1; 
+  position: relative;
+}
+
+
+
+/* ================= Mobile Responsive ================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .hero {
+    width: 100%;
+    margin: 40px auto 20px auto;
+    padding: 0 10px;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .hero p {
+    font-size: 14px;
+    line-height: 22px;
+  }
+
+  .search-bar {
+    flex-direction: column;
+    align-items: stretch;
+    width: 90%;
+    height: auto;
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .search-field {
+    min-width: 100%;
+    padding: 8px 0;
+  }
+
+  .search-field:not(:last-of-type)::after {
+    display: none;
+  }
+
+  .search-btn {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px 0;
+  }
+
+  .city-bg {
+    margin-top: -60px;
+  }
+
+  .city-bg img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo img {
+    width: 100px;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .logo span {
+    font-size: 20px;
+  }
+
+  .nav-links a {
+    font-size: 15px;
+  }
+
+  .hero h1 {
+    font-size: 18px;
+  }
+
+  .hero p {
+    font-size: 12px;
+  }
+
+  .search-field select {
+    font-size: 14px;
+  }
+
+  .search-btn {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+

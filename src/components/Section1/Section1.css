@@ -1,0 +1,304 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section1 {
+  padding: 50px 70px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  width: 384px;
+  height: 505px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #00000040;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  position: relative;
+  height: 67px;
+}
+
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.user-info h4 {
+  font-size: 23px;
+  margin: 0;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 35px;
+}
+
+.verified-img {
+  width: 25px;
+  height: 25px;
+}
+
+.user-info p {
+  font-size: 10px;
+  margin: 4px 0 0;
+  padding: 1px 5px;
+  background: rgba(188, 44, 61, 0.1);
+  color: #bc2c3d;
+  border-radius: 12px;
+  display: inline-block;
+}
+
+.dropdown {
+  margin-left: auto;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.card-image {
+  position: relative;
+}
+
+.card-image img {
+  width: 384px;
+  height: 259px;
+  object-fit: cover;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+.nav-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 26px;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  padding: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.nav-icon:hover {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+/* .nav-icon.left img{
+   height: 20px;
+  width: 20px;
+} */
+.nav-icon.left {
+  background: #000;
+  border: 1px solid black;
+}
+
+.nav-icon.right {
+  right: 0px;
+   background: #000;
+}
+
+.card-body {
+  padding: 0px 15px;
+}
+
+.card-body h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.card-body h3 span {
+  font-size: 15px;
+  font-weight: 100;
+}
+
+.card-body .location {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 100%;
+  color: #000000;
+  margin: 6px 0;
+}
+
+.card-body .desc {
+  font-size: 18px;
+  font-weight: 500;
+  color: #000000;
+}
+
+.card-body p span {
+  font-size: 15px;
+  color: #bc2c3d;
+  font-weight: 500;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  padding: 10px 15px 15px;
+}
+
+.call-btn,
+.msg-btn {
+  border: none;
+  background: #bc2c3d1a;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.call-btn {
+  width: 67px;
+}
+
+.msg-btn {
+  width: 108px;
+}
+
+.view-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 35px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.view-more button {
+  padding: 12px 30px;
+  border: none;
+  background: #bc2c3d;
+  color: #fff;
+  font-size: 15px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 300;
+  width: 202px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.view-more button:hover {
+  background: #a52331;
+}
+
+.hr {
+  position: relative;
+  top: 68px;
+  z-index: -1;
+  color: #00000040;
+}
+
+
+
+
+/* ========== Mobile & Tablet Responsive (Always 2 Cards per Row) ========== */
+@media (max-width: 768px) {
+  .section1 {
+    padding: 15px;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr); /* ✅ 2 box ek row me */
+    gap: 12px;
+  }
+
+  .card {
+    width: 100%;          /* ✅ full responsive */
+    height: auto;         /* ✅ no fixed height */
+  }
+
+  .card-image img {
+    width: 100%;          /* ✅ responsive width */
+    height: 180px;        /* ✅ fix ek decent height for uniform look */
+    object-fit: cover;    /* ✅ image properly crop ho */
+    border-radius: 8px;
+  }
+
+  .card-header {
+    padding: 8px 10px;
+    height: auto;         /* ✅ header bhi flexible */
+  }
+
+  .profile-img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .user-info h4 {
+    font-size: 16px;
+  }
+
+  .verified-img {
+    width: 18px;
+    height: 18px;
+  }
+
+  .user-info p {
+    font-size: 9px;
+    padding: 2px 6px;
+  }
+
+  .card-body h3 {
+    font-size: 15px;
+  }
+
+  .card-body h3 span {
+    font-size: 12px;
+  }
+
+  .card-body .location,
+  .card-body .desc {
+    font-size: 13px;
+  }
+
+  .card-actions {
+    padding: 8px 10px 12px;
+  }
+
+  .call-btn,
+  .msg-btn {
+    font-size: 12px;
+    height: 26px;
+  }
+
+  .view-more {
+    margin-top: 20px;
+  }
+
+  .view-more button {
+    width: 160px;
+    height: 36px;
+    font-size: 14px;
+  }
+}

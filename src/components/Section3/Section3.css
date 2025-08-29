@@ -1,0 +1,111 @@
+.section-container {
+  width: 1197px;
+  height: 100%px;
+  flex-shrink: 0;
+  margin: 0 auto;
+  color: #000;
+  font-family: "Poppins";
+  padding: 20px;
+  margin-bottom: 70px;
+  margin-top: 70px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.section-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: rgb(51, 50, 50);
+}
+
+
+
+
+/* ✅ Desktop same rahega, kuch change nahi */
+.section-container {
+  width: 1197px;
+  height: auto;
+  flex-shrink: 0;
+  margin: 0 auto;
+  color: #000;
+  font-family: "Poppins";
+  padding: 20px;
+  margin-bottom: 70px;
+  margin-top: 70px;
+}
+
+.section-title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.section-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: rgb(51, 50, 50);
+}
+
+/* ================= Mobile Responsive ================= */
+@media (max-width: 768px) {
+  .section-container {
+    width: 100%;         /* ✅ full width on mobile */
+    padding: 15px;       /* ✅ thoda kam padding */
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .section-title {
+    font-size: 14px;
+    text-align: center;  /* ✅ center align */
+  }
+
+  .section-subtitle {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .section-text {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: justify; /* ✅ better readability */
+  }
+}
+
+@media (max-width: 480px) {
+  .section-container {
+    padding: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+  .section-title,
+  .section-subtitle {
+    font-size: 12px;
+  }
+
+  .section-text {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
